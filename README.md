@@ -62,6 +62,9 @@ Data:
 
 ## Results
 
+
+Model note: the numbers below were measured with claude-sonnet-4-5 and claude-haiku-4-5 (and gpt-4o-mini where shown) before Anthropic retired the 4.5 models on November 30, 2026. The code now defaults to claude-sonnet-5-5 and claude-haiku-5-5 at their current list prices, so a fresh `npm run measure` will produce different cost figures. These tables stay until it is re-run.
+
 Live, 2026-11-24: text-embedding-3-small for the vector index, claude-haiku-4-5 for the reranker and the answers. The embeddings are recorded to `data/replay/embeddings.json` and every chat call (750 rerank, 200 answer) to `data/replay/chat.json`. The block below is `npm run measure` with no keys, replaying both; the live run printed the same tables.
 
 ```

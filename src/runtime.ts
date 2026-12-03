@@ -12,7 +12,7 @@ import { lexicalReranker, llmReranker, type Reranker } from "./rerank.ts";
 // Scripts print `describe` at the top so a reader knows which numbers they
 // are looking at.
 
-export const DEFAULT_CHAT_MODEL = "claude-haiku-4-5";
+export const DEFAULT_CHAT_MODEL = "claude-haiku-5-5";
 export const DEFAULT_EMBED_MODEL = "text-embedding-3-small";
 export const REPLAY_PATH = join(import.meta.dirname, "..", "data", "replay", "chat.json");
 export const EMBED_REPLAY_PATH = join(import.meta.dirname, "..", "data", "replay", "embeddings.json");
